@@ -1,0 +1,14 @@
+{
+  "name": "copilot-review-batch-fix",
+  "version": "1.0.0",
+  "description": "CLI to batch-collect PR review comments and dispatch grouped fixes via Copilot cloud agent",
+  "main": "index.js",
+  "bin": {
+    "review-batch-fix": "./cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["github", "copilot", "code-review", "batch-fix", "cli"],
+  "license": "MIT"
+}
